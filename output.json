@@ -1,0 +1,8 @@
+{
+  "feedback" : "Needs Improvement",
+  "matchedEmail" : "I forgot my password.",
+  "overallScore" : 45.2,
+  "expectedReply" : "Please click the Forgot Password option to reset your password.",
+  "incomingEmail" : "Hi Team, I forgot my account password. Please help.",
+  "generatedReply" : "Hello,\n\nTo regain access to your account, please use the \"Forgot Password\" link on the login page to set a new password."
+}

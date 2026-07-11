@@ -1,0 +1,122 @@
+[
+  {
+    "email": "I forgot my password.",
+    "reply": "Please click the Forgot Password option to reset your password."
+  },
+  {
+    "email": "I cannot login to my account.",
+    "reply": "Please verify your username and password. If the issue continues, reset your password."
+  },
+  {
+    "email": "My account is locked.",
+    "reply": "Your account has been locked after multiple failed login attempts. Please wait 30 minutes or contact support."
+  },
+  {
+    "email": "Can I take leave tomorrow?",
+    "reply": "Yes, your leave request has been noted."
+  },
+  {
+    "email": "I need two days leave.",
+    "reply": "Your leave request has been forwarded to your manager."
+  },
+  {
+    "email": "I am sick today.",
+    "reply": "Take care. Your sick leave request has been recorded."
+  },
+  {
+    "email": "Can we reschedule today's meeting?",
+    "reply": "Sure. Please let us know your preferred time."
+  },
+  {
+    "email": "Meeting is postponed.",
+    "reply": "Thank you for informing us. We will update the schedule."
+  },
+  {
+    "email": "Please cancel tomorrow's meeting.",
+    "reply": "Your meeting has been cancelled successfully."
+  },
+  {
+    "email": "Application crashes while opening.",
+    "reply": "Please share the error message and application version."
+  },
+  {
+    "email": "The application is not responding.",
+    "reply": "Please restart the application and share the error if it persists."
+  },
+  {
+    "email": "Software keeps crashing.",
+    "reply": "Please reinstall the application or contact technical support."
+  },
+  {
+    "email": "VPN is not connecting.",
+    "reply": "Please check your internet connection and VPN credentials."
+  },
+  {
+    "email": "Unable to connect to VPN.",
+    "reply": "Please restart the VPN client and try again."
+  },
+  {
+    "email": "VPN login failed.",
+    "reply": "Please verify your VPN username and password."
+  },
+  {
+    "email": "How can I update my profile?",
+    "reply": "Go to Settings > Profile and update your details."
+  },
+  {
+    "email": "How do I change my email address?",
+    "reply": "Please visit your profile settings to update your email address."
+  },
+  {
+    "email": "Need to update phone number.",
+    "reply": "Please update your phone number from the account settings page."
+  },
+  {
+    "email": "I have not received my salary.",
+    "reply": "Please contact the payroll team with your employee ID."
+  },
+  {
+    "email": "Salary is delayed.",
+    "reply": "We apologize for the delay. The payroll team is reviewing your request."
+  },
+  {
+    "email": "Need salary slip.",
+    "reply": "Your salary slip can be downloaded from the employee portal."
+  },
+  {
+    "email": "How can I apply for an internship?",
+    "reply": "Please visit our careers page and submit your application."
+  },
+  {
+    "email": "Any openings for freshers?",
+    "reply": "Please check the Careers section for current openings."
+  },
+  {
+    "email": "I want to apply for a job.",
+    "reply": "Thank you for your interest. Please submit your resume through our careers portal."
+  },
+  {
+    "email": "Email verification link expired.",
+    "reply": "Please request a new verification email from the login page."
+  },
+  {
+    "email": "Verification email not received.",
+    "reply": "Please check your spam folder or request a new verification email."
+  },
+  {
+    "email": "OTP not received.",
+    "reply": "Please wait a few minutes and request a new OTP."
+  },
+  {
+    "email": "How do I delete my account?",
+    "reply": "Please contact customer support to initiate account deletion."
+  },
+  {
+    "email": "Need help with account deletion.",
+    "reply": "Our support team will assist you with account deletion."
+  },
+  {
+    "email": "Account hacked.",
+    "reply": "Please reset your password immediately and contact our security team."
+  }
+]
