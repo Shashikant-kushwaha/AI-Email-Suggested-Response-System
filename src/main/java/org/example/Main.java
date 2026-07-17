@@ -13,7 +13,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // Load Dataset
+        // Load Dataset classes
         DatasetService datasetService = new DatasetService();
         List<EmailPair> dataset = datasetService.loadEmails();
 
